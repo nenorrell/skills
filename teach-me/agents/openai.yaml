@@ -1,0 +1,4 @@
+interface:
+  display_name: "Teach Me"
+  short_description: "Explore any topic with interactive lessons and local labs"
+  default_prompt: "Use $teach-me to turn this topic into a hands-on lesson I can explore and practice."

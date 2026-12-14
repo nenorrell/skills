@@ -1,0 +1,21 @@
+{
+  "learner": "A beginning history student who can read a short account but tends to treat each sentence as equally certain.",
+  "outcomes": {
+    "source": "Given an unfamiliar account, distinguish what the writer could observe from what they inferred and justify the distinction with the text."
+  },
+  "evidence": {
+    "source": {
+      "task": "Give the learner a fresh fictional diary entry, 'From my window I saw the mayor run past. He must have feared the crowd.' Let them mark what the writer saw and explain what remains uncertain, without suggested selections.",
+      "criteria": "The response grounds the running in the writer's view and explains why running alone cannot establish the mayor's motive. Accept other plausible motives and equivalent wording.",
+      "false_positive": "Selecting the last sentence because of its position could look right. Vary the order in practice and ask for the reason behind the distinction."
+    }
+  },
+  "practice": [
+    {
+      "supports": ["source"],
+      "guidance": "Model a witness reading. 'I heard bells' describes a sound. 'A wedding began' is one possible cause. Ask what else might produce the sound.",
+      "action": "In 'The town was celebrating. I saw flags on every roof,' select the detail a camera could capture. Compare the selection with a second account about a visiting delegation.",
+      "feedback": "If the learner selects celebrating, show how the same flags could greet visitors. Invite them to mark the visible detail that both readings share. If they select flags, ask which account would help establish the occasion."
+    }
+  ]
+}
